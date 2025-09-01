@@ -1,0 +1,45 @@
+{
+  "name": "ceat-srilanka-chatbot",
+  "version": "1.0.0",
+  "description": "Interactive chatbot for CEAT Tyres Sri Lanka with comprehensive product information, store locations, and customer support features",
+  "main": "index.html",
+  "scripts": {
+    "start": "node server.js",
+    "serve": "python server.py",
+    "dev": "node server.js",
+    "powershell-server": "powershell -ExecutionPolicy Bypass -File powershell_server.ps1",
+    "open": "start index.html"
+  },
+  "keywords": [
+    "chatbot",
+    "ceat",
+    "tyres",
+    "sri-lanka",
+    "customer-service",
+    "automotive",
+    "interactive",
+    "responsive",
+    "vanilla-javascript"
+  ],
+  "author": "CEAT Sri Lanka Development Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VihaNdraco/ceat-srilanka-chatbot.git"
+  },
+  "homepage": "https://VihaNdraco.github.io/ceat-srilanka-chatbot",
+  "bugs": {
+    "url": "https://github.com/VihaNdraco/ceat-srilanka-chatbot/issues"
+  },
+  "engines": {
+    "node": ">=12.0.0",
+    "python": ">=3.6.0"
+  },
+  "devDependencies": {},
+  "dependencies": {},
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

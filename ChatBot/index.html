@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CEAT Tyres Sri Lanka - ChatBot</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <img src="https://www.ceat.com/images/ceat-logo.png" alt="CEAT Logo" onerror="this.style.display='none'">
+                <h1>CEAT Tyres Sri Lanka</h1>
+            </div>
+            <div class="subtitle">Your Trusted Tyre Partner</div>
+        </header>
+
+        <div class="chatbot-container">
+            <div class="chat-header">
+                <i class="fas fa-robot"></i>
+                <span>CEAT Assistant</span>
+                <div class="status-indicator online"></div>
+            </div>
+            
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="message-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="message-content">
+                        <p>Hello! Welcome to <strong>CEAT Sri Lanka</strong> - Your trusted tyre partner. I'm here to help you with:</p>
+                        <ul>
+                            <li>🚗 Tyre recommendations for all vehicles</li>
+                            <li>📍 Official dealer locations across Sri Lanka</li>
+                            <li>💰 Real-time pricing and availability</li>
+                            <li>🔧 Professional services & installation</li>
+                            <li>📞 Contact information & support</li>
+                            <li>🏢 Company information & technology</li>
+                        </ul>
+                        <p><strong>CEAT Kelani Holdings</strong> - Sri Lanka's No.1 tyre manufacturer with advanced German technology!</p>
+                        <p>How can I assist you today?</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quick-actions">
+                <div class="quick-actions-section">
+                    <div class="section-title">🚗 Vehicle Types</div>
+                    <div class="quick-buttons-row">
+                        <button class="quick-btn" onclick="sendQuickMessage('car tyres')">Car Tyres</button>
+                        <button class="quick-btn" onclick="sendQuickMessage('SUV tyres')">SUV Tyres</button>
+                        <button class="quick-btn" onclick="sendQuickMessage('motorcycle tyres')">Motorcycle</button>
+                        <button class="quick-btn" onclick="sendQuickMessage('commercial tyres')">Commercial</button>
+                    </div>
+                </div>
+                
+                <div class="quick-actions-section">
+                    <div class="section-title">🔍 Popular Products</div>
+                    <div class="quick-buttons-row">
+                        <button class="quick-btn" onclick="sendQuickMessage('Fuelsmarrt tyres')">Fuelsmarrt</button>
+                        <button class="quick-btn" onclick="sendQuickMessage('SecuraDrive tyres')">SecuraDrive</button>
+                        <button class="quick-btn" onclick="sendQuickMessage('Zoom X3 tyres')">Zoom X3</button>
+                        <button class="quick-btn" onclick="sendQuickMessage('Milaze X3 tyres')">Milaze X3</button>
+                    </div>
+                </div>
+                
+                <div class="quick-actions-section">
+                    <div class="section-title">🛠️ Services & Info</div>
+                    <div class="quick-buttons-row">
+                        <button class="quick-btn" onclick="sendQuickMessage('pricing information')">Pricing</button>
+                        <button class="quick-btn" onclick="sendQuickMessage('installation service')">Installation</button>
+                        <button class="quick-btn" onclick="sendQuickMessage('store locations')">Dealers</button>
+                        <button class="quick-btn" onclick="sendQuickMessage('warranty information')">Warranty</button>
+                    </div>
+                </div>
+                
+                <div class="quick-actions-section">
+                    <div class="section-title">📞 Support & Company</div>
+                    <div class="quick-buttons-row">
+                        <button class="quick-btn" onclick="sendQuickMessage('contact information')">Contact</button>
+                        <button class="quick-btn" onclick="sendQuickMessage('about company')">About CEAT</button>
+                        <button class="quick-btn" onclick="sendQuickMessage('technology information')">Technology</button>
+                        <button class="quick-btn" onclick="sendQuickMessage('recommend tyres')">Recommendations</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-container">
+                <input type="text" id="chatInput" placeholder="Type your message here..." onkeypress="handleKeyPress(event)">
+                <button id="sendButton" onclick="sendMessage()">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2024 CEAT Tyres Sri Lanka. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
